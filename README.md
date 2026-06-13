@@ -77,9 +77,9 @@
 | 🥇 | Hult Prize Campus Finals | HITK, Kolkata | **Winner** |
 | 🎖️ | Hult Prize India Finals | IIT Bombay | **National Finalist** |
 | 🥉 | IIC Innovation Challenge | Heritage Institute | **2nd Runner-Up** |
+| 🎖️ | Smart India Hackathon | Govt. of India | **Finalist** |
 | 🎖️ | Kshitij — NLP Challenge | IIT Kharagpur | **Finalist** |
 | 🎖️ | Kshitij — B-Plan Competition | IIT Kharagpur | **Finalist** |
-| 🎖️ | Smart India Hackathon | Govt. of India | **Finalist** |
 | 🎖️ | Data Science Hackathon | IIT Kharagpur | **Finalist** |
 | 🎖️ | Showdown 2025 | NIT Durgapur | **Finalist** |
 | 🥉 | Hack Heritage | Heritage Institute | **2nd Runner-Up** |
@@ -90,21 +90,15 @@
 
 ## 🧠 What I Actually Do
 
-<div align="center">
+I build AI systems end-to-end — not just the model, but the pipeline, the API, and the thing that ships to users. Fine-tuning LLMs, wiring RAG pipelines, writing CV systems that run at 30fps. Engineering student by day. Problem destroyer by night.
 
-```python
-avijnan = {
-    "currently"  : "Parsing India's DPDPA 2023 into a JSON knowledge tree w/ Gemini 2.5 Flash",
-    "obsessed_with": ["LLM fine-tuning", "RAG pipelines", "real-time CV", "agentic AI"],
-    "daily_tools": ["Python", "PyTorch", "LangChain", "FastAPI", "Linux"],
-    "superpower" : "Turning PDFs and raw data into intelligent, production-ready systems",
-    "learning"   : ["Knowledge Graphs", "Multi-Agent Systems", "Model Quantization"],
-    "based_in"   : "Kolkata, India 🇮🇳",
-    "open_to"    : "Research collabs · Hackathons · Anything hard",
-}
-```
+**Currently hacking on** — Parsing India's DPDPA 2023 into a hierarchical JSON knowledge tree using Gemini 2.5 Flash.
 
-</div>
+**Obsessed with** — LLM fine-tuning · RAG · real-time computer vision · agentic AI workflows
+
+**Learning next** — Knowledge Graphs · Multi-Agent Systems · Model Quantization
+
+**Open to** — Research collabs · Hackathons · Anything genuinely hard · Based in Kolkata 🇮🇳
 
 ---
 
