@@ -1,179 +1,157 @@
 <div align="center">
 
-<br/>
-
-# Avijnan Purkait
-
-**B.Tech CSE-AIML · Heritage Institute of Technology, Kolkata · 2023–2027**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=AI+%26+ML+Engineer;Building+intelligent+systems+that+ship.;Computer+Vision+%C2%B7+NLP+%C2%B7+LLM+Fine-Tuning;RAG+pipelines+%C2%B7+Full-Stack+AI+Apps)](https://git.io/typing-svg)
-
-<br/>
-
-[![Gmail](https://img.shields.io/badge/avijnanpurkait%40gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:avijnanpurkait@gmail.com)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/avi-dev-machine)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/avi--dev--machine-0d1117?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/avi-dev-machine)
+![header](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=300&section=header&text=AVIJNAN%20PURKAIT&fontSize=60&fontColor=fff&fontAlignY=45&desc=AI%20%2F%20ML%20Engineer%20%E2%80%94%20I%20build%20things%20that%20think.&descSize=16&descAlignY=65&animation=twinkling&stroke=7C3AED&strokeWidth=2)
 
 </div>
 
-<br/>
+<div align="center">
 
----
-
-I design and build **end-to-end AI systems** — from fine-tuned language models and computer vision pipelines to production-ready backends that put those models in front of real users. Currently deepening expertise in **LLM architecture**, **semantic retrieval**, and **agentic AI workflows**.
-
----
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=900&color=7C3AED&center=true&vCenter=true&width=700&lines=B.Tech+CSE-AIML+%C2%B7+Heritage+Institute+%C2%B7+%2723-%2727;LLMs+that+actually+work.+CV+that+actually+ships.;RAG+%C2%B7+Fine-Tuning+%C2%B7+Real-Time+Vision+Systems;National+hackathon+winner+%F0%9F%8F%86+building+in+public.;Open+to+collabs+that+push+the+boundary.)](https://git.io/typing-svg)
 
 <br/>
 
-## Tech Stack
+[![Gmail](https://img.shields.io/badge/-avijnanpurkait@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:avijnanpurkait@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/avi-dev-machine)
+[![GitHub](https://img.shields.io/badge/-avi--dev--machine-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/avi-dev-machine)
+![Profile Views](https://komarev.com/ghpvc/?username=avi-dev-machine&style=flat-square&color=7C3AED&label=profile+views)
+
+</div>
+
+---
+
+<div align="center">
+
+```
+  I don't just use AI — I build the infrastructure it runs on.
+  Fine-tuning models, shipping RAG pipelines, writing CV systems
+  that run at 30fps. Engineering student by day, problem destroyer
+  by night. Based in Kolkata. Building for the world.
+```
+
+</div>
+
+---
+
+## ⚡ Stack
 
 <div align="center">
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 **AI / ML**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
-![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=1C3C3C)
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=150458)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=013243)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 **APIs & Models**
 
-![Gemini](https://img.shields.io/badge/Gemini_2.5_Flash-0d1117?style=for-the-badge&logo=google&logoColor=8E75B2)
-![OpenAI](https://img.shields.io/badge/OpenAI_Whisper-0d1117?style=for-the-badge&logo=openai&logoColor=ffffff)
+![Gemini](https://img.shields.io/badge/Gemini_2.5_Flash-8E75B2?style=for-the-badge&logo=google&logoColor=white)
+![OpenAI](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
 
-**Backend & Infrastructure**
+**Backend**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Flask](https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=ffffff)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
-<br/>
-
 ---
 
-## Projects
-
-### [Setuka](https://github.com/avi-dev-machine/setuka) — Decentralized Emergency Response Infrastructure
-Offline-first digital safety system built for regions with degraded or zero connectivity. Intelligent alert routing and a resilient backend architecture ensure emergency communication works when traditional networks don't.
-
-`Python` `FastAPI` `Distributed Systems` `Offline-first`
-
----
-
-### [LLM Semantic Retrieval Engine](https://github.com/avi-dev-machine)
-Production RAG pipeline combining embedding-based contextual search with a fine-tuned language model for intelligent response generation. Designed for high-precision document Q&A at scale.
-
-`LangChain` `PyTorch` `RAG` `Embedding Pipelines` `FastAPI`
-
----
-
-### [Real-Time Pose Estimation & Exercise Analytics](https://github.com/avi-dev-machine) — SIH 25073
-Computer vision system for real-time human pose tracking and movement evaluation. Generates per-rep performance metrics and biomechanical feedback aligned with Smart India Hackathon PS 25073.
-
-`OpenCV` `PyTorch` `Computer Vision` `Real-Time Inference`
-
----
-
-### [Context-Aware NLP Intelligence Platform](https://github.com/avi-dev-machine)
-Advanced NLP system using embeddings and language models for semantic understanding, contextual reasoning, and automated document processing pipelines.
-
-`Transformers` `LangChain` `Semantic Search` `NLP`
-
----
-
-### [AI Organ Matching System](https://github.com/avi-dev-machine)
-Data-driven donor-recipient matching platform featuring compatibility scoring algorithms and full-stack integration. Brings ML decision-making into a life-critical workflow.
-
-`Python` `FastAPI` `ML Scoring` `Full-Stack AI`
-
----
-
-### [SPARSHA — Braille Accessibility Platform](https://github.com/avi-dev-machine) — Jadavpur University
-Extended and optimized a text-to-Braille conversion system for visually impaired users. Built GUI with voice control, fine-tuned OpenAI Whisper for speech recognition, and implemented OCR pipelines using Google Cloud Vision API.
-
-`OpenCV` `pytesseract` `Whisper` `Cloud Vision API` `Accessibility`
-
-<br/>
-
----
-
-## Recognition
-
-| Year | Competition | Result |
-|------|-------------|--------|
-| 2026 | Hult Prize — HITK Campus | 🥇 Winner |
-| 2026 | Hult Prize India Finals — IIT Bombay | 🎖 National Finalist |
-| 2026 | IIC Innovation Challenge — Heritage Institute | 🥉 2nd Runner-Up |
-| 2026 | Kshitij IIT KGP — NLP Challenge | 🎖 Finalist |
-| 2026 | Kshitij IIT KGP — B-Plan Competition | 🎖 Finalist |
-| 2025 | Smart India Hackathon (SIH) | 🎖 Finalist |
-| 2025 | IIT Kharagpur Data Science Hackathon | 🎖 Finalist |
-| 2025 | NIT Durgapur Showdown | 🎖 Finalist |
-| 2024 | Hack Heritage | 🥉 2nd Runner-Up |
-
-<br/>
-
----
-
-## GitHub Stats
+## 🏆 Wins & Recognition
 
 <div align="center">
 
-<img height="170" src="https://streak-stats.demolab.com?user=avi-dev-machine&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=EF4444&currStreakLabel=A78BFA&sideLabels=8B949E&dates=8B949E&currStreakNum=ffffff&sideNums=ffffff" />
+| | Competition | Org | Result |
+|---|---|---|---|
+| 🥇 | Hult Prize Campus Finals | HITK, Kolkata | **Winner** |
+| 🎖️ | Hult Prize India Finals | IIT Bombay | **National Finalist** |
+| 🥉 | IIC Innovation Challenge | Heritage Institute | **2nd Runner-Up** |
+| 🎖️ | Kshitij — NLP Challenge | IIT Kharagpur | **Finalist** |
+| 🎖️ | Kshitij — B-Plan Competition | IIT Kharagpur | **Finalist** |
+| 🎖️ | Smart India Hackathon | Govt. of India | **Finalist** |
+| 🎖️ | Data Science Hackathon | IIT Kharagpur | **Finalist** |
+| 🎖️ | Showdown 2025 | NIT Durgapur | **Finalist** |
+| 🥉 | Hack Heritage | Heritage Institute | **2nd Runner-Up** |
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avi-dev-machine&layout=compact&theme=tokyonight&bg_color=0D1117&border_color=30363D&title_color=A78BFA&text_color=8B949E&hide_border=false&langs_count=8" />
+</div>
+
+---
+
+## 🧠 What I Actually Do
+
+<div align="center">
+
+```python
+avijnan = {
+    "currently"  : "Parsing India's DPDPA 2023 into a JSON knowledge tree w/ Gemini 2.5 Flash",
+    "obsessed_with": ["LLM fine-tuning", "RAG pipelines", "real-time CV", "agentic AI"],
+    "daily_tools": ["Python", "PyTorch", "LangChain", "FastAPI", "Linux"],
+    "superpower" : "Turning PDFs and raw data into intelligent, production-ready systems",
+    "learning"   : ["Knowledge Graphs", "Multi-Agent Systems", "Model Quantization"],
+    "based_in"   : "Kolkata, India 🇮🇳",
+    "open_to"    : "Research collabs · Hackathons · Anything hard",
+}
+```
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=avi-dev-machine&theme=tokyonight&hide_border=true&background=0D1117&stroke=7C3AED&ring=7C3AED&fire=EF4444&currStreakLabel=7C3AED&dates=8B949E&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8B949E" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avi-dev-machine&layout=compact&theme=tokyonight&bg_color=0D1117&border_color=7C3AED&title_color=7C3AED&text_color=8B949E&langs_count=8" height="165"/>
 
 </div>
 
 <div align="center">
 
-<br/>
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=avi-dev-machine&bg_color=0D1117&color=A78BFA&line=A78BFA&point=ffffff&area=true&area_color=A78BFA&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=avi-dev-machine&bg_color=0D1117&color=7C3AED&line=7C3AED&point=ffffff&area=true&area_color=7C3AED&hide_border=true&radius=6)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
-<br/>
-
 ---
 
-## Contribution Map
+## 🐍 Eating Commits Since 2023
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
+  <img alt="snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
 
-<br/>
+---
+
+## 🎲 Today's Fuel
+
+<div align="center">
+
+[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)](https://github.com/piyushsuthar/github-readme-quotes)
+
+</div>
 
 ---
 
 <div align="center">
 
-`avijnanpurkait@gmail.com` · Kolkata, India
-
-![visitors](https://komarev.com/ghpvc/?username=avi-dev-machine&style=flat-square&color=A78BFA&label=profile+views)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&text=Let%27s%20build%20something%20that%20matters.&fontSize=16&fontColor=7C3AED&fontAlignY=65&animation=twinkling)
 
 </div>
