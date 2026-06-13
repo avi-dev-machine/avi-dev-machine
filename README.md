@@ -1,180 +1,191 @@
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=200&section=header&text=AVIJNAN%20PURKAIT&fontSize=40&fontColor=00FF41&fontAlignY=38&desc=AI%20%2F%20ML%20ENGINEER&descAlignY=58&descSize=16&animation=fadeIn&fontFamily=monospace)
+
 <div align="center">
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&pause=800&color=00FF41&center=true&vCenter=true&width=700&lines=AI+%26+ML+Engineer+%F0%9F%A4%96;Computer+Vision+%7C+NLP+%7C+LLM+Fine-Tuning;RAG+Pipelines+%7C+Deep+Learning+%7C+FastAPI;Hult+Prize+2026+Winner+%F0%9F%8F%86;Kolkata+%E2%86%92+Everywhere+%F0%9F%8C%8D;Currently+making+LLMs+do+illegal+things+%F0%9F%94%A5)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+<div align="center">
+
+## 🕹️ INSERT COIN TO BEGIN
+
 ```
- █████╗ ██╗   ██╗██╗      ██╗███╗   ██╗ █████╗ ███╗   ██╗
-██╔══██╗██║   ██║██║      ██║████╗  ██║██╔══██╗████╗  ██║
-███████║██║   ██║██║      ██║██╔██╗ ██║███████║██╔██╗ ██║
-██╔══██║╚██╗ ██╔╝██║      ██║██║╚██╗██║██╔══██║██║╚██╗██║
-██║  ██║ ╚████╔╝ ██║██╗   ██║██║ ╚████║██║  ██║██║ ╚████║
-╚═╝  ╚═╝  ╚═══╝  ╚═╝╚═╝   ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚═╝  ╚═══╝
-        P  U  R  K  A  I  T
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   NAME     ›  Avijnan Purkait                               ║
+║   CLASS    ›  AI / ML Engineer  (UNLOCKED ✅)               ║
+║   SCHOOL   ›  Heritage Institute of Technology, Kolkata     ║
+║   DEGREE   ›  B.Tech CSE-AIML   [2023 ──────────── 2027]   ║
+║                                                              ║
+║   SPECIALISATIONS                                           ║
+║   ├── 🧠  LLM Fine-Tuning & Prompt Engineering              ║
+║   ├── 👁️   Computer Vision  (Real-Time Systems)             ║
+║   ├── 📝  NLP  (Semantic Search, Embeddings)                ║
+║   ├── 🔗  RAG Pipelines                                     ║
+║   └── 🚀  Full-Stack AI  (FastAPI · Flask · REST)           ║
+║                                                              ║
+║   LOCATION ›  Kolkata, India  📍                            ║
+║   STATUS   ›  🟢  OPEN TO COLLABS                          ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=AI+%26+ML+Engineer+%F0%9F%A4%96;Computer+Vision+%7C+NLP+%7C+LLM+Fine-Tuning;RAG+Pipelines+%7C+Deep+Learning;Hult+Prize+Winner+%F0%9F%8F%86;Building+the+future+from+Kolkata+%F0%9F%87%AE%F0%9F%87%B3)](https://git.io/typing-svg)
+</div>
+
+---
+
+## ⚔️ ARSENAL
+
+<div align="center">
+
+### LANGUAGES
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### AI / ML STACK
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### BACKEND & TOOLS
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_2.5_Flash-8E75B2?style=for-the-badge&logo=google&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+## 🎮 SKILL TREE  —  CURRENT XP
+
+```
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║  🧠  LLM Fine-Tuning       ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░  [LVL 16]   ║
+║  👁️   Computer Vision       ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░  [LVL 15]   ║
+║  📝  NLP & Embeddings       ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░  [LVL 16]   ║
+║  🔗  RAG Architecture       ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░  [LVL 14]   ║
+║  🐍  Python                 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░  [LVL 17]   ║
+║  🔭  Prompt Engineering     ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░  [LVL 13]   ║
+║  🚀  FastAPI / Backend      ▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░  [LVL 12]   ║
+║  📊  Data Science           ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░  [LVL 14]   ║
+║  🌐  Full-Stack AI Apps     ▓▓▓▓▓▓▓▓▓▓▓░░░░░░░  [LVL 11]   ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+```
+
+---
+
+## 🏆 TROPHY ROOM  —  ACHIEVEMENTS UNLOCKED
+
+```
+ ╔══╦══════════════════════════════════════════════════╦══════╗
+ ║🥇║  Hult Prize HITK 2026                           ║  WIN ║
+ ╠══╬══════════════════════════════════════════════════╬══════╣
+ ║🎖️ ║  Hult India Finalist 2026  ·  IIT Bombay        ║  TOP ║
+ ╠══╬══════════════════════════════════════════════════╬══════╣
+ ║🥉║  IIC Innovation Challenge 2026  ·  Heritage      ║  3RD ║
+ ╠══╬══════════════════════════════════════════════════╬══════╣
+ ║🎖️ ║  Kshitij IIT KGP 2026  ·  NLP Challenge         ║  FIN ║
+ ╠══╬══════════════════════════════════════════════════╬══════╣
+ ║🎖️ ║  Kshitij IIT KGP 2026  ·  B-Plan Competition    ║  FIN ║
+ ╠══╬══════════════════════════════════════════════════╬══════╣
+ ║🎖️ ║  Smart India Hackathon 2025                      ║  FIN ║
+ ╠══╬══════════════════════════════════════════════════╬══════╣
+ ║🎖️ ║  IIT KGP Data Science Hackathon 2025             ║  FIN ║
+ ╠══╬══════════════════════════════════════════════════╬══════╣
+ ║🎖️ ║  NIT Durgapur Showdown 2025                      ║  FIN ║
+ ╠══╬══════════════════════════════════════════════════╬══════╣
+ ║🥉║  Hack Heritage 2024                              ║  3RD ║
+ ╚══╩══════════════════════════════════════════════════╩══════╝
+```
+
+<div align="center">
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=avi-dev-machine&theme=matrix&column=7&margin-w=8&no-bg=true&no-frame=false)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+---
+
+## 📡 ACTIVITY RADAR
+
+<div align="center">
+
+[![Avijnan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=avi-dev-machine&theme=react-dark&color=00FF41&line=00FF41&point=FF6B35&area=true&hide_border=false&radius=8)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=avi-dev-machine&theme=dark&border=00FF41&ring=00FF41&fire=FF6B35&currStreakLabel=00FF41&dates=AAAAAA)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+## 🌐 WAKATIME  —  HOURS IN THE MATRIX
+
+<!--  Add your WakaTime username below if you use it  -->
+<!--  https://wakatime.com/@avi-dev-machine           -->
+
+> 🔌 _Plug in [WakaTime](https://wakatime.com) to auto-track your coding hours and flex here._
+
+---
+
+## 🎲 RANDOM DEV QUOTE  —  BOSS WISDOM
+
+<div align="center">
+
+[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true&quote=First%2C%20solve%20the%20problem.%20Then%2C%20write%20the%20code.&author=John%20Johnson)](https://github.com/piyushsuthar/github-readme-quotes)
+
+</div>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
 
 ---
 
-<div align="center">
-
-## 🕹️ PLAYER CARD
-
-```
-╔══════════════════════════════════════════════════════════╗
-║  NAME    : Avijnan Purkait                              ║
-║  CLASS   : AI / ML Engineer                             ║
-║  SCHOOL  : Heritage Institute of Technology, Kolkata    ║
-║  DEGREE  : B.Tech CSE-AIML  [2023 → 2027]              ║
-║  SPEC    : CV · NLP · LLM Fine-Tuning · RAG             ║
-║  RANK    : 🏆 National Competition Winner               ║
-║  STATUS  : 🟢 LEVELING UP                              ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</div>
-
----
-
-## ⚔️ TECH ARSENAL
+## 📟 OPEN CHANNELS
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-</div>
-
 ```
-SKILL TREE
-╔══════════════════════════════════════════════════════╗
-║  🧠 LLM Fine-Tuning    ████████████████░░  88%      ║
-║  👁️  Computer Vision    ███████████████░░░  83%      ║
-║  📝 NLP / Embeddings   ████████████████░░  88%      ║
-║  🔗 RAG Pipelines      ███████████████░░░  83%      ║
-║  🐍 Python             █████████████████░  95%      ║
-║  🚀 FastAPI / Backend  █████████████░░░░░  72%      ║
-╚══════════════════════════════════════════════════════╝
+$ nmap avijnan --ports social
+PORT       STATE   SERVICE
+──────────────────────────────
+📧 25/smtp  OPEN    avijnanpurkait@gmail.com
+💼 443/https OPEN   linkedin.com/in/avi-dev-machine
+🐙 22/git   OPEN    github.com/avi-dev-machine
+──────────────────────────────
+SCAN COMPLETE — 3/3 PORTS OPEN
 ```
 
----
-
-## 🗺️ PROJECTS — SIDE QUESTS COMPLETED
-
-```
-QUEST LOG
-╔════════════════════════════════════════════════════════════╗
-║                                                            ║
-║  [★★★] SETUKA                                             ║
-║        Decentralized emergency response for               ║
-║        low-connectivity regions. Offline-first.           ║
-║        Status: SHIPPED ✅                                 ║
-║                                                            ║
-║  [★★★] LLM SEMANTIC RETRIEVAL ENGINE                      ║
-║        RAG pipeline · embedding search ·                  ║
-║        fine-tuned LLM response generation                 ║
-║        Status: SHIPPED ✅                                 ║
-║                                                            ║
-║  [★★☆] REAL-TIME POSE ESTIMATION SYSTEM                   ║
-║        CV-based exercise analytics · SIH 25073            ║
-║        Human pose tracking + perf metrics                 ║
-║        Status: SHIPPED ✅                                 ║
-║                                                            ║
-║  [★★☆] CONTEXT-AWARE NLP PLATFORM                         ║
-║        Semantic understanding · contextual                ║
-║        reasoning · automated text processing              ║
-║        Status: SHIPPED ✅                                 ║
-║                                                            ║
-║  [★★☆] AI ORGAN MATCHING SYSTEM                           ║
-║        Compatibility scoring · full-stack                 ║
-║        donor-recipient matching engine                    ║
-║        Status: SHIPPED ✅                                 ║
-║                                                            ║
-╚════════════════════════════════════════════════════════════╝
-```
-
----
-
-## 🏆 ACHIEVEMENTS UNLOCKED
-
-```
-TROPHY CASE
- 🥇  Hult Prize HITK 2026           → WINNER
- 🎖️  Hult India Finalist 2026       → IIT BOMBAY
- 🥉  IIC Innovation Challenge 2026   → 2nd RUNNER-UP
- 🎖️  Kshitij 2026 IIT KGP           → NLP FINALIST
- 🎖️  Kshitij 2026 IIT KGP           → B-PLAN FINALIST
- 🎖️  Smart India Hackathon 2025      → FINALIST
- 🎖️  IIT KGP Data Science Hack 2025  → FINALIST
- 🎖️  NIT Durgapur Showdown 2025      → FINALIST
- 🥉  Hack Heritage 2024              → 2nd RUNNER-UP
-```
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=avi-dev-machine&theme=matrix&column=7&margin-w=10&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 📊 STATS SCREEN
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=avi-dev-machine&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&border_color=00FF41&title_color=00FF41&icon_color=00FF41"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avi-dev-machine&layout=compact&langs_count=8&theme=chartreuse-dark&border_color=00FF41&title_color=00FF41"/>
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=avi-dev-machine&theme=dark&border=00FF41&ring=00FF41&fire=FF6B35&currStreakLabel=00FF41&font=Press+Start+2P)](https://git.io/streak-stats)
-
-</div>
-
----
-
-## 📈 ACTIVITY LOG
-
-<div align="center">
-
-[![Avijnan's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=avi-dev-machine&theme=react-dark&color=00FF41&line=00FF41&point=FF6B35&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 📡 CONNECT TERMINAL
-
-<div align="center">
-
-```bash
-$ ping avijnan --social
-> Scanning channels...
-```
-
-[![Gmail](https://img.shields.io/badge/avijnanpurkait@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avijnanpurkait@gmail.com)
+[![Gmail](https://img.shields.io/badge/avijnanpurkait%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avijnanpurkait@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/avi-dev-machine)
-[![GitHub](https://img.shields.io/badge/avi--dev--machine-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/avi-dev-machine)
-
-```bash
-> All channels open. Let's build something. 🤝
-```
+[![GitHub](https://img.shields.io/badge/avi--dev--machine-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/avi-dev-machine)
 
 </div>
 
@@ -185,10 +196,12 @@ $ ping avijnan --social
 ![Visitor Count](https://profile-counter.glitch.me/avi-dev-machine/count.svg)
 
 ```
-[ INSERT COIN TO COLLAB ]
-      ★ GAME ON ★
+▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+█  THANKS FOR VISITING MY PROFILE  █
+█    PRESS START TO COLLABORATE    █
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
 ```
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=100&section=footer)
-
 </div>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:000000&height=120&section=footer)
