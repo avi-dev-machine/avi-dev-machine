@@ -1,151 +1,341 @@
+<!-- ═══════════════════════════════════════════════════════════════
+     AVIJNAN PURKAIT · PROFILE README
+     Repo must be named exactly:  avi-dev-machine/avi-dev-machine
+     ═══════════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=300&section=header&text=AVIJNAN%20PURKAIT&fontSize=60&fontColor=fff&fontAlignY=45&desc=AI%20%2F%20ML%20Engineer%20%E2%80%94%20I%20build%20things%20that%20think.&descSize=16&descAlignY=65&animation=twinkling&stroke=7C3AED&strokeWidth=2)
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:7C3AED&height=320&section=header&text=AVIJNAN%20PURKAIT&fontSize=62&fontColor=ffffff&fontAlignY=40&desc=%E2%9A%A1%20I%20build%20things%20that%20think%20%E2%9A%A1&descSize=20&descAlignY=62&animation=twinkling&stroke=7C3AED&strokeWidth=2" width="100%"/>
+
+<a href="https://github.com/avi-dev-machine">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&multiline=false&repeat=true&width=900&height=55&lines=%3E+whoami+%E2%86%92+AI+%2F+ML+Engineer+%F0%9F%A7%A0;%3E+LLMs+that+actually+work.;%3E+CV+that+runs+at+30fps+%F0%9F%8E%A5;%3E+RAG+%C2%B7+Fine-Tuning+%C2%B7+Agents+%C2%B7+Full-Stack;%3E+National+hackathon+winner+%F0%9F%8F%86;%3E+COO+%40+Setuka+%E2%80%94+mesh+networks+that+save+lives+%F0%9F%93%A1;%3E+Engineering+student+by+day.+Problem+destroyer+by+night.+%F0%9F%94%A5" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING%20IN%20PUBLIC-7C3AED?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/MODE-BEAST-EF4444?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/COFFEE-OVERFLOW-F59E0B?style=for-the-badge&labelColor=0D1117&logo=buymeacoffee&logoColor=white" />
+<img src="https://img.shields.io/badge/BASED%20IN-KOLKATA%20%F0%9F%87%AE%F0%9F%87%B3-10B981?style=for-the-badge&labelColor=0D1117" />
+
+<br/><br/>
+
+<a href="https://avijnanpurkait.vercel.app"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-avijnanpurkait.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117"/></a>
+<a href="mailto:avijnanpurkait@gmail.com"><img src="https://img.shields.io/badge/GMAIL-HIRE_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117"/></a>
+<a href="https://linkedin.com/in/avi-dev-machine"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117"/></a>
+<img src="https://komarev.com/ghpvc/?username=avi-dev-machine&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS&labelColor=0D1117"/>
 
 </div>
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&pause=900&color=7C3AED&center=true&vCenter=true&width=700&lines=B.Tech+CSE-AIML+%C2%B7+Heritage+Institute+%C2%B7+%2723-%2727;LLMs+that+actually+work.+CV+that+actually+ships.;RAG+%C2%B7+Fine-Tuning+%C2%B7+Real-Time+Vision+Systems;National+hackathon+winner+%F0%9F%8F%86+building+in+public.;Open+to+collabs+that+push+the+boundary.)](https://git.io/typing-svg)
 
 <br/>
 
-[![Gmail](https://img.shields.io/badge/-avijnanpurkait@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:avijnanpurkait@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/avi-dev-machine)
-[![GitHub](https://img.shields.io/badge/-avi--dev--machine-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/avi-dev-machine)
-![Profile Views](https://komarev.com/ghpvc/?username=avi-dev-machine&style=flat-square&color=7C3AED&label=profile+views)
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
-</div>
-
----
+## 🖥️ `> ./boot_sequence.sh`
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=1500&color=22C55E&center=true&vCenter=true&width=760&height=130&multiline=true&repeat=true&lines=%5B+OK+%5D+Loading+neural+cortex...;%5B+OK+%5D+Mounting+PyTorch+%2B+TensorFlow...;%5B+OK+%5D+Spinning+up+FastAPI+endpoints...;%5B+OK+%5D+Caffeine+levels%3A+CRITICAL+%E2%9A%A0%EF%B8%8F;%5B+OK+%5D+Ready+to+destroy+hard+problems+%F0%9F%9A%80" />
+
+</div>
+
+```python
+class Avijnan:
+    """The human behind the commits."""
+
+    def __init__(self):
+        self.name        = "Avijnan Purkait"
+        self.alias       = "avi-dev-machine"
+        self.role        = ["AI/ML Engineer", "Full-Stack Builder", "COO @ Setuka"]
+        self.education   = "B.Tech CSE-AIML · Heritage Institute of Technology · '23–'27"
+        self.location    = "Kolkata, India 🇮🇳"
+        self.superpowers = ["LLM Fine-Tuning", "RAG Pipelines", "Real-Time CV", "Agentic AI"]
+        self.fuel        = ["Coffee ☕", "Hard problems 🧩", "Hackathon adrenaline ⚡"]
+        self.mindset     = "If it doesn't exist, build it. If it's broken, rebuild it better."
+
+    def day(self):  return "Engineering student 🎓"
+    def night(self): return "Problem destroyer 😈"
+
+    def currently(self):
+        return {
+            "hacking_on" : "India's DPDPA 2023 → hierarchical JSON knowledge tree (Gemini 2.5 Flash)",
+            "learning"   : ["Knowledge Graphs", "Multi-Agent Systems", "Model Quantization"],
+            "open_to"    : ["Research collabs", "Hackathons", "Anything genuinely hard"],
+        }
 ```
-  I don't just use AI — I build the infrastructure it runs on.
-  Fine-tuning models, shipping RAG pipelines, writing CV systems
-  that run at 30fps. Engineering student by day, problem destroyer
-  by night. Based in Kolkata. Building for the world.
-```
 
-</div>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
----
-
-## ⚡ Stack
+## 🧠 `THE ARSENAL`
 
 <div align="center">
 
-**Languages**
+### 🔥 Languages & Core
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,bash,html,css&perline=8&theme=dark" />
 
-**AI / ML**
+### 🤖 AI · ML · DL
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&perline=8&theme=dark" />
 
-**APIs & Models**
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-7C3AED?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini_2.5_Flash-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
-![Gemini](https://img.shields.io/badge/Gemini_2.5_Flash-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-![OpenAI](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white)
+### ⚙️ Full-Stack & Backend
 
-**Backend**
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,fastapi,flask,postgres,mongodb&perline=8&theme=dark" />
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### 🛠️ DevOps & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vercel,vscode,figma,arduino&perline=9&theme=dark" />
 
 </div>
 
----
-
-## 🏆 Wins & Recognition
+### ⚡ Power Levels
 
 <div align="center">
 
-| | Competition | Org | Result |
-|---|---|---|---|
-| 🥇 | Hult Prize Campus Finals | HITK, Kolkata | **Winner** |
-| 🎖️ | Hult Prize India Finals | IIT Bombay | **National Finalist** |
-| 🥉 | IIC Innovation Challenge | Heritage Institute | **2nd Runner-Up** |
-| 🎖️ | Smart India Hackathon | Govt. of India | **Finalist** |
-| 🎖️ | Kshitij — NLP Challenge | IIT Kharagpur | **Finalist** |
-| 🎖️ | Kshitij — B-Plan Competition | IIT Kharagpur | **Finalist** |
-| 🎖️ | Data Science Hackathon | IIT Kharagpur | **Finalist** |
-| 🎖️ | Showdown 2025 | NIT Durgapur | **Finalist** |
-| 🥉 | Hack Heritage | Heritage Institute | **2nd Runner-Up** |
+| Skill | Level |
+|:--|:--|
+| 🐍 **Python** | ![](https://geps.dev/progress/95?dangerColor=7C3AED&warningColor=7C3AED&successColor=7C3AED) |
+| 🧠 **Deep Learning (PyTorch / TF)** | ![](https://geps.dev/progress/90?dangerColor=7C3AED&warningColor=7C3AED&successColor=7C3AED) |
+| 👁️ **Computer Vision (OpenCV)** | ![](https://geps.dev/progress/90?dangerColor=7C3AED&warningColor=7C3AED&successColor=7C3AED) |
+| 🔗 **LLMs · RAG · Agents** | ![](https://geps.dev/progress/92?dangerColor=7C3AED&warningColor=7C3AED&successColor=7C3AED) |
+| 🌐 **Full-Stack (React · Next · FastAPI)** | ![](https://geps.dev/progress/85?dangerColor=7C3AED&warningColor=7C3AED&successColor=7C3AED) |
+| 🧩 **DSA & Problem Solving** | ![](https://geps.dev/progress/88?dangerColor=7C3AED&warningColor=7C3AED&successColor=7C3AED) |
+| ⚙️ **C++ / Systems** | ![](https://geps.dev/progress/80?dangerColor=7C3AED&warningColor=7C3AED&successColor=7C3AED) |
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
-## 🧠 What I Actually Do
-
-I build AI systems end-to-end — not just the model, but the pipeline, the API, and the thing that ships to users. Fine-tuning LLMs, wiring RAG pipelines, writing CV systems that run at 30fps. Engineering student by day. Problem destroyer by night.
-
-**Currently hacking on** — Parsing India's DPDPA 2023 into a hierarchical JSON knowledge tree using Gemini 2.5 Flash.
-
-**Obsessed with** — LLM fine-tuning · RAG · real-time computer vision · agentic AI workflows
-
-**Learning next** — Knowledge Graphs · Multi-Agent Systems · Model Quantization
-
-**Open to** — Research collabs · Hackathons · Anything genuinely hard · Based in Kolkata 🇮🇳
-
----
-
-## 📊 GitHub Stats
+## 🚀 `FEATURED BUILDS`
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=avi-dev-machine&theme=tokyonight&hide_border=true&background=0D1117&stroke=7C3AED&ring=7C3AED&fire=EF4444&currStreakLabel=7C3AED&dates=8B949E&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8B949E" height="165"/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avi-dev-machine&layout=compact&theme=tokyonight&bg_color=0D1117&border_color=7C3AED&title_color=7C3AED&text_color=8B949E&langs_count=8" height="165"/>
+### 📡 Setuka
+**Deep-tech safety startup** — LoRa mesh emergency communication for off-grid environments. When networks die, Setuka doesn't.
+
+<img src="https://img.shields.io/badge/LoRa-Mesh-10B981?style=flat-square"/> <img src="https://img.shields.io/badge/Embedded-IoT-F59E0B?style=flat-square"/> <img src="https://img.shields.io/badge/Role-COO-7C3AED?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧬 SolveX
+**Multi-domain step-by-step solver** with synced visuals & animations. Ask anything, watch it get solved on screen.
+
+<img src="https://img.shields.io/badge/LangGraph-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚖️ Sahayak — DPDP Compliance AI
+Parsing **DPDPA 2023** into a hierarchical JSON knowledge tree and powering a compliance chatbot on top.
+
+<img src="https://img.shields.io/badge/Gemini_2.5_Flash-8E75B2?style=flat-square"/> <img src="https://img.shields.io/badge/RAG-EF4444?style=flat-square"/> <img src="https://img.shields.io/badge/Knowledge_Tree-10B981?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🏛️ Anumati — Smart India Hackathon
+AI-driven **AICTE workflow** automation, built with team *NothingToLose*. SIH Finalist energy. 🎖️
+
+<img src="https://img.shields.io/badge/SIH-Finalist-F59E0B?style=flat-square"/> <img src="https://img.shields.io/badge/Workflow-AI-7C3AED?style=flat-square"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏭 Agentic AI for Industrial Intelligence
+Technical Project Lead on an industry–academia collaboration bringing agents to the factory floor.
+
+<img src="https://img.shields.io/badge/Agentic_AI-EF4444?style=flat-square"/> <img src="https://img.shields.io/badge/Industry-4.0-0A66C2?style=flat-square"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Liquidation Guardian
+DeFi automation that watches **Aave health factors** so positions don't get liquidated while you sleep.
+
+<img src="https://img.shields.io/badge/DeFi-Aave-B6509E?style=flat-square"/> <img src="https://img.shields.io/badge/Web3-Automation-10B981?style=flat-square"/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=avi-dev-machine&bg_color=0D1117&color=7C3AED&line=7C3AED&point=ffffff&area=true&area_color=7C3AED&hide_border=true&radius=6)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Pinned: Anumati (SIH)](https://github-readme-stats.vercel.app/api/pin/?username=avi-dev-machine&repo=nothingtolose-sih26263&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED)](https://github.com/avi-dev-machine/nothingtolose-sih26263)
+[![Pinned: Sahayak (DPDP Framework)](https://github-readme-stats.vercel.app/api/pin/?username=avi-dev-machine&repo=dpdpframework&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED)](https://github.com/avi-dev-machine/dpdpframework)
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
-## 🐍 Eating Commits Since 2023
+## 🏆 `HALL OF FAME`
 
 <div align="center">
+
+| | Competition | Organiser | Result |
+|:-:|:--|:--|:--|
+| 🥇 | **Hult Prize — Campus Finals** | HITK, Kolkata | **WINNER** |
+| 🎖️ | **Hult Prize — India Finals** | IIT Bombay | **National Finalist** |
+| 🎖️ | **Smart India Hackathon** | Govt. of India | **Finalist** |
+| 🎖️ | **Kshitij — NLP Challenge** | IIT Kharagpur | **Finalist** |
+| 🎖️ | **Kshitij — B-Plan Competition** | IIT Kharagpur | **Finalist** |
+| 🎖️ | **Data Science Hackathon** | IIT Kharagpur | **Finalist** |
+| 🎖️ | **Showdown 2025** | NIT Durgapur | **Finalist** |
+| 🥉 | **IIC Innovation Challenge** | Heritage Institute | **2nd Runner-Up** |
+| 🥉 | **Hack Heritage** | Heritage Institute | **2nd Runner-Up** |
+
+<br/>
+
+<img src="https://img.shields.io/badge/🏆_WINS-1-F59E0B?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/🎖️_FINALS-6-7C3AED?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/🥉_PODIUMS-2-CD7F32?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/🔥_HACKATHON_ADDICT-CONFIRMED-EF4444?style=for-the-badge&labelColor=0D1117"/>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+## 🧩 `DSA & COMPETITIVE GRIND`
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Arrays-✔-7C3AED?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Linked_Lists-✔-7C3AED?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Trees_&_Graphs-✔-7C3AED?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Dynamic_Programming-✔-7C3AED?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Greedy-✔-7C3AED?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Backtracking-✔-7C3AED?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Heaps_&_Tries-✔-7C3AED?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Segment_Trees-⚡-EF4444?style=flat-square&labelColor=0D1117"/>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+## 📊 `LIVE STATS`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=avi-dev-machine&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&ring_color=7C3AED&count_private=true&include_all_commits=true" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avi-dev-machine&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&langs_count=8" height="180"/>
+
+<img src="https://streak-stats.demolab.com?user=avi-dev-machine&theme=tokyonight&hide_border=true&background=0D1117&stroke=7C3AED&ring=7C3AED&fire=EF4444&currStreakLabel=A78BFA&dates=8B949E&currStreakNum=ffffff&sideNums=ffffff&sideLabels=8B949E" height="170"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=avi-dev-machine&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+
+<br/>
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=avi-dev-machine&bg_color=0D1117&color=A78BFA&line=7C3AED&point=ffffff&area=true&area_color=7C3AED&hide_border=true&radius=8)](https://github.com/avi-dev-machine)
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+## 🎮 `GAME ZONE`
+
+> *Yes, the README is a game. Your contribution graph is the level.*
+
+<div align="center">
+
+### 🐍 Snake is eating my commits
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/avi-dev-machine/avi-dev-machine/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/avi-dev-machine/avi-dev-machine/output/github-snake.svg"/>
+  <img alt="snake eating contributions" src="https://raw.githubusercontent.com/avi-dev-machine/avi-dev-machine/output/github-snake-dark.svg"/>
 </picture>
 
+### 🏙️ My commits as a 3D city
+
+<img src="https://raw.githubusercontent.com/avi-dev-machine/avi-dev-machine/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
+
+### 🕹️ Play something while you're here
+
+[![Chess](https://img.shields.io/badge/♟️_PLAY-CHESS-1a1a2e?style=for-the-badge&labelColor=0D1117)](https://lichess.org)
+[![2048](https://img.shields.io/badge/🔢_PLAY-2048-EDC22E?style=for-the-badge&labelColor=0D1117)](https://play2048.co)
+[![Dino](https://img.shields.io/badge/🦖_PLAY-CHROME_DINO-10B981?style=for-the-badge&labelColor=0D1117)](https://chromedino.com)
+[![Typing](https://img.shields.io/badge/⌨️_TEST-YOUR_WPM-7C3AED?style=for-the-badge&labelColor=0D1117)](https://monkeytype.com)
+[![Gartic](https://img.shields.io/badge/🧠_BEAT-MY_HACKATHON_STREAK-EF4444?style=for-the-badge&labelColor=0D1117)](https://github.com/avi-dev-machine)
+
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
-## 🎲 Today's Fuel
+## 🧬 `DEV PERSONALITY`
 
 <div align="center">
 
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)](https://github.com/piyushsuthar/github-readme-quotes)
+| 🎭 Trait | 📖 Description |
+|:--|:--|
+| 🔥 **Obsessive Builder** | Doesn't stop at the notebook — ships the pipeline, the API *and* the UI |
+| ⚡ **Hackathon Animal** | Thrives under a 24-hour clock and a bad Wi-Fi connection |
+| 🧠 **First-Principles Thinker** | Reads the paper, then rewrites the idea better |
+| 🚀 **Founder Brain** | COO mindset: product, people and pitch — not just code |
+| 🌙 **Night Owl** | Best commits happen after midnight. Fact. |
+| 🤝 **Collab Magnet** | Always up for a research jam with smart, weird people |
 
 </div>
 
----
+### 🎯 `RADAR`
+
+| 🔭 Currently Obsessed With | 📚 Learning Next | 🤝 Open To |
+|:--|:--|:--|
+| LLM Fine-Tuning | Knowledge Graphs | Research Collabs |
+| RAG Pipelines | Multi-Agent Systems | Hackathon Teams |
+| Real-Time Computer Vision | Model Quantization | Hard, weird problems |
+| Agentic AI Workflows | Edge / TinyML | Startups that matter |
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+## 🔮 `WHAT I'M BUILDING TOWARDS`
+
+```diff
++ AI systems that ship — not demos that die in notebooks
++ Mesh networks that keep people alive when the grid goes dark
++ Agentic companies that run themselves
++ A name that makes "Made in Kolkata" mean something in AI
+- Tutorial hell
+- "It works on my machine"
+```
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+## 🎲 `TODAY'S FUEL`
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&text=Let%27s%20build%20something%20that%20matters.&fontSize=16&fontColor=7C3AED&fontAlignY=65&animation=twinkling)
+[![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=false)](https://github.com/piyushsuthar/github-readme-quotes)
+
+<br/>
+
+### 📬 Let's build something that makes people go *"wait, what?"*
+
+<a href="mailto:avijnanpurkait@gmail.com"><img src="https://img.shields.io/badge/📩_DROP_A_MAIL-EA4335?style=for-the-badge&labelColor=0D1117"/></a>
+<a href="https://linkedin.com/in/avi-dev-machine"><img src="https://img.shields.io/badge/🔗_LET'S_CONNECT-0A66C2?style=for-the-badge&labelColor=0D1117"/></a>
+<a href="https://avijnanpurkait.vercel.app"><img src="https://img.shields.io/badge/🌐_SEE_MY_WORK-7C3AED?style=for-the-badge&labelColor=0D1117"/></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:302b63,100:0f0c29&height=160&section=footer&text=Let's%20build%20something%20that%20matters.&fontSize=22&fontColor=ffffff&fontAlignY=68&animation=twinkling" width="100%"/>
 
 </div>
